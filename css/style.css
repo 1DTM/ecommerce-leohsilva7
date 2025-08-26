@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat";
+}
+.paragrafo{
+    background-color: #00AEFF;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    font-size: 16px;
+}
+.jordan{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    font-weight: bold;
+    font-size: 24px;
+}
+.image{
+    background-image: url(../imgs/Group\ 19.png);
+    height: 378px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+}
+.text{
+    margin-left: 100px;
+}
+.text h1{
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.text p{
+    font-size: 24px;
+    font-weight: 500;
+}
+.mid{
+    margin-top: 69px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.mid h2{
+    color: #181818;
+    font-size: 32px;
+}
+.mid p{
+    color: #474747;
+    font-size: 20px;
+    margin-top: 17px;
+}
+.shoes-body{
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+.shoe-card{
+    background-color: #EBE9EA;
+    width: 415px;
+    height: 302px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+footer{
+    background-color: #00AEFF;
+    height: 60px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 100px;
+    font-weight: 500px;
+    font-size: 18px;
+}
+@media (max-width: 768px) {
+    .image{
+        background-image: url(../imgs/Air-Jordan-1-Retro-High-OG-Wmns-TWIST-Feminino\ 1.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .text{
+        margin-left: 20px;
+        gap: 12px;
+    }
+    .text h1{
+        font-size: 28px;
+        font-weight: bold;
+    }
+    .text p{
+        font-size: 16px;
+        font-weight: 500;
+    }
+    .mid h2{
+        font-size: 28px;
+    }
+    .mid p{
+        font-size: 16px;
+        text-align: center;
+    }
+    .shoes-body{
+        gap: 30px;
+    }
+    .shoe-card{
+        width: 90%;
+    }
+}
