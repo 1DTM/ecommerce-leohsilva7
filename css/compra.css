@@ -1,0 +1,156 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "montserrat";
+}
+body{
+    background-color: #F5F5F5;
+}
+.paragrafo{
+    background-color: #00AEFF;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    color: #181818;
+    font-family: Montserrat;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+.jordan{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    color: #181818;
+    font-family: Montserrat;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    background-color: white;
+    margin-bottom: 50px;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 250px;
+    background-color: white;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.new{
+    margin-top: 15px;
+    background-color: rgb(224, 224, 222);
+    width: 47px;
+    border: 1 px solid;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+}
+h1{
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.mens{
+    color: #737373;
+    margin-bottom: 40px;
+}
+.price{
+    margin-bottom: 20px;
+    font-weight: bold;
+    font-size: 40px;
+}
+.grid{
+    display: flex;
+    flex-wrap: wrap;
+}
+.shoes-card{
+    margin-right: 10px;
+    width: 70px;
+    height: 70px;
+    align-self: center;
+}
+.shoes-card img{
+    width: 70px;
+    height: 70px;
+}
+.size{
+    font-weight: bold;
+    font-size: 15px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+.size-buttons{
+    display: flex;
+    gap: 0px;
+    margin: 0;
+}
+.size-buttons button{
+    width: 30px;
+    height: 30px;
+    border: 1px solid white;
+   border-radius: 5px;
+   background-color: rgb(245, 245, 245);
+   margin-bottom: 30px;
+   font-weight: bold;
+}
+.size-buttons .XS{
+   width: 40px;
+   height: 30px;
+   background-color: #e2e1e1;
+}
+.buttons-buy{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.buttons-buy button{
+    width: 200px;
+    height: 50px;
+    margin-bottom: 40px;
+    border: 1px solid;
+    border-radius: 8px;
+}
+.cart{
+    background-color: black;
+    color: white;
+    font-weight: bold;
+}
+.buttons-buy .favorite{
+    font-weight: bold;
+    background-color: white;
+    border-color: #737373;
+}
+
+.shipping{
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+.get{
+    color: black;
+}
+.get a{
+    color: black;
+}
+footer{
+    background-color: #00AEFF;
+    height: 60px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+    color: #181818;
+    font-family: Montserrat;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
